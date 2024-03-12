@@ -27,7 +27,7 @@
 
 7. Для изменения языка игры используйте .reg файлы для Windows, которые можно найти в архиве с лаунчером.
 
-![6распаковка](https://github.com/7-fs/l4d-fs/blob/main/images/l4d_6.png?raw=true)
+![7распаковка](https://github.com/7-fs/l4d-fs/blob/main/images/l4d_7.png?raw=true)
 
 ## Обновление:
 
