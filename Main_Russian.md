@@ -14,7 +14,7 @@
 2. Скачайте архив с кеш-файлами для Left 4 Dead. Эти файлы не содержат контент игры, поэтому необходимо иметь официальную копию игры. [Скачать кеш-файлы](https://drive.google.com/file/d/1SNZmZaNJhLaBk9bI8d6jyk6HmdUUkzs5/view?usp=sharing).
 ![архивкеш](https://github.com/7-fs/l4d-fs/blob/main/images/l4d_2.png?raw=true)
 3. После загрузки архива, распакуйте его содержимое в папку, где вы планируете хранить игру. Например, "C:/Left4Dead/".
-
+![3распаковка](https://github.com/7-fs/l4d-fs/blob/main/images/l4d_3.png?raw=true)
 4. Убедитесь, что после распаковки кеша у вас есть следующие папки:
    - `left4dead`
    - `left4dead_dlc3`
